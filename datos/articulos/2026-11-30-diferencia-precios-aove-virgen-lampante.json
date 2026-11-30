@@ -1,0 +1,50 @@
+{
+ "bloques": [
+  {
+   "texto": "Análisis en origen de las categorías",
+   "tipo": "subtitulo"
+  },
+  {
+   "texto": "El mercado del aceite de oliva en origen muestra comportamientos diferenciados entre las distintas calidades del producto. Según los datos de Oleista correspondientes al 25 de noviembre de 2026, el aceite de oliva virgen extra (AOVE) en España cotiza a 3,140 euros por kilo, registrando una variación negativa del 2,2 % tanto en la sesión anterior como en el cómputo semanal, aunque mantiene una subida del 0,2 % en el último mes. Su rango de precios en los últimos treinta días se ha situado entre 3,100 y 3,210 euros por kilo.",
+   "tipo": "parrafo"
+  },
+  {
+   "texto": "Por su parte, el aceite virgen se sitúa en 2,900 euros por kilo en la misma fecha del 25 de noviembre de 2026. Esta categoría presenta una bajada del 0,5 % respecto a la sesión anterior y del 1,4 % en la semana, frente a un incremento mensual del 0,6 %, con un intervalo de treinta días que oscila entre 2,813 y 2,940 euros por kilo. Finalmente, el aceite lampante marca un precio de 2,828 euros por kilo el 25 de noviembre de 2026, lo que representa un aumento del 5,1 % tanto en la sesión anterior como en la variación semanal, y del 3,8 % en el último mes, con un rango de 2,690 a 2,850 euros por kilo.",
+   "tipo": "parrafo"
+  },
+  {
+   "texto": "Datos territoriales y referencias oficiales",
+   "tipo": "subtitulo"
+  },
+  {
+   "texto": "En el ámbito territorial, los datos de Andalucía con fecha del 18 de noviembre de 2026 reflejan un AOVE a 3,270 euros por kilo, sin cambios en la sesión y en la semana, pero con un ascenso del 4,5 % en el mes y un rango de 3,050 a 3,270 euros por kilo. El virgen en Andalucía cotiza a 2,930 euros por kilo en esa misma fecha, con variaciones planas en la sesión y semana, una bajada del 1,3 % mensual y un rango de 2,840 a 2,970 euros por kilo. El lampante andaluz se sitúa en 2,650 euros por kilo el 18 de noviembre de 2026, con variaciones de menos 5,4 % en la semana y menos 8,0 % en el mes, oscilando entre 2,650 y 2,880 euros por kilo en treinta días.",
+   "tipo": "parrafo"
+  },
+  {
+   "texto": "Por otro lado, la referencia oficial semanal del Ministerio de Agricultura, correspondiente al boletín de la semana 46 del 2026 (del 9 al 15 de noviembre de 2026), sitúa la media en España para el AOVE en 3,100 euros por kilo, con una subida semanal del 0,1 % y un descenso del 5,0 % en cuatro semanas. El virgen se sitúa en una media nacional de 2,876 euros por kilo, con variaciones del menos 0,0 % semanal y menos 4,8 % en cuatro semanas. El lampante oficial alcanza los 2,743 euros por kilo, con un incremento semanal del 0,1 % y una bajada del 4,8 % en el periodo de cuatro semanas.",
+   "tipo": "parrafo"
+  }
+ ],
+ "claves": [],
+ "contenido_markdown": "## Análisis en origen de las categorías\n\nEl mercado del aceite de oliva en origen muestra comportamientos diferenciados entre las distintas calidades del producto. Según los datos de Oleista correspondientes al 25 de noviembre de 2026, el aceite de oliva virgen extra (AOVE) en España cotiza a 3,140 euros por kilo, registrando una variación negativa del 2,2 % tanto en la sesión anterior como en el cómputo semanal, aunque mantiene una subida del 0,2 % en el último mes. Su rango de precios en los últimos treinta días se ha situado entre 3,100 y 3,210 euros por kilo.\n\nPor su parte, el aceite virgen se sitúa en 2,900 euros por kilo en la misma fecha del 25 de noviembre de 2026. Esta categoría presenta una bajada del 0,5 % respecto a la sesión anterior y del 1,4 % en la semana, frente a un incremento mensual del 0,6 %, con un intervalo de treinta días que oscila entre 2,813 y 2,940 euros por kilo. Finalmente, el aceite lampante marca un precio de 2,828 euros por kilo el 25 de noviembre de 2026, lo que representa un aumento del 5,1 % tanto en la sesión anterior como en la variación semanal, y del 3,8 % en el último mes, con un rango de 2,690 a 2,850 euros por kilo.\n\n## Datos territoriales y referencias oficiales\n\nEn el ámbito territorial, los datos de Andalucía con fecha del 18 de noviembre de 2026 reflejan un AOVE a 3,270 euros por kilo, sin cambios en la sesión y en la semana, pero con un ascenso del 4,5 % en el mes y un rango de 3,050 a 3,270 euros por kilo. El virgen en Andalucía cotiza a 2,930 euros por kilo en esa misma fecha, con variaciones planas en la sesión y semana, una bajada del 1,3 % mensual y un rango de 2,840 a 2,970 euros por kilo. El lampante andaluz se sitúa en 2,650 euros por kilo el 18 de noviembre de 2026, con variaciones de menos 5,4 % en la semana y menos 8,0 % en el mes, oscilando entre 2,650 y 2,880 euros por kilo en treinta días.\n\nPor otro lado, la referencia oficial semanal del Ministerio de Agricultura, correspondiente al boletín de la semana 46 del 2026 (del 9 al 15 de noviembre de 2026), sitúa la media en España para el AOVE en 3,100 euros por kilo, con una subida semanal del 0,1 % y un descenso del 5,0 % en cuatro semanas. El virgen se sitúa en una media nacional de 2,876 euros por kilo, con variaciones del menos 0,0 % semanal y menos 4,8 % en cuatro semanas. El lampante oficial alcanza los 2,743 euros por kilo, con un incremento semanal del 0,1 % y una bajada del 4,8 % en el periodo de cuatro semanas.",
+ "entradilla": "Análisis de las cotizaciones en origen para las categorías de aceite de oliva, destacando las cifras registradas en España y sus regiones.",
+ "estado": "published",
+ "etiquetas": [
+  "aove",
+  "precios",
+  "aceite de oliva",
+  "mercado"
+ ],
+ "fecha_publicacion": "2026-11-30",
+ "fuente": {
+  "fecha": "2026-11-25",
+  "nombre": "Oleista",
+  "titulo": "Cotizaciones del aceite de oliva",
+  "url": "https://oleista.com/es/precios"
+ },
+ "meta_descripcion": "Consulta la diferencia de precios entre AOVE, virgen y lampante en España según los datos de mercado disponibles para el sector oleícola.",
+ "redactado_con_ia": true,
+ "slug": "2026-11-30-diferencia-precios-aove-virgen-lampante",
+ "tipo": "analisis",
+ "titulo": "Diferencia de precios entre virgen extra, virgen y lampante"
+}
