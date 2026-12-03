@@ -1,0 +1,50 @@
+{
+ "bloques": [
+  {
+   "texto": "Una herramienta digital para la campaña actual",
+   "tipo": "subtitulo"
+  },
+  {
+   "texto": "Según recoge Mercacei, el Ministerio de Agricultura, Soberanía Alimentaria y Forestal de Italia (Masaf) ha anunciado la operatividad del nuevo Documento Electrónico de Acompañamiento Oleícola Provisional (DAOP) en su portal SIAN. Esta medida, prevista en un decreto ministerial firmado a finales de octubre de 2026, busca acompañar la campaña oleícola actual mediante un procedimiento digital accesible y simplificado que refuerza la transparencia y el control sobre el sector.",
+   "tipo": "parrafo"
+  },
+  {
+   "texto": "El ministro de Agricultura italiano, Francesco Lollobrigida, ha señalado que el objetivo principal de esta iniciativa es proteger el valor del aceite de oliva virgen extra 100% italiano frente a la competencia desleal y la especulación. Tal y como detalla la información, el sistema pretende garantizar unos ingresos justos para los productores del país transalpino y ofrecer total seguridad a los consumidores mediante un control riguroso del origen del producto.",
+   "tipo": "parrafo"
+  },
+  {
+   "texto": "Reducción de cargas administrativas y control mediante códigos QR",
+   "tipo": "subtitulo"
+  },
+  {
+   "texto": "Uno de los aspectos más destacados del DAOP es la reducción de la burocracia para los operadores. El portal del SIAN recopila automáticamente la información corporativa y personal ya existente en las bases de datos oficiales, como el registro telemático del aceite o el expediente empresarial, evitando así duplicidades. Al generar el documento, el sistema asigna un número, una fecha y un código QR único que debe acompañar a la mercancía durante su transporte.",
+   "tipo": "parrafo"
+  },
+  {
+   "texto": "Durante las labores de inspección en carretera o en las propias instalaciones, las autoridades competentes pueden escanear este código QR para acceder en tiempo real a todos los datos de la carga, incluidos remitente, destinatario, volumen y tipo de aceite. Asimismo, el desarrollo conjunto de AGEA e ICQRF incorpora una aplicación que permite cotejar de forma automatizada las cantidades de aceituna recolectada con el aceite obtenido, blindando así la trazabilidad frente a posibles fraudes en el mercado.",
+   "tipo": "parrafo"
+  }
+ ],
+ "claves": [
+  "Nuevo documento digital DAOP ya operativo en el portal SIAN de Italia.",
+  "El sistema simplifica trámites administrativos y reutiliza datos oficiales.",
+  "Incluye un código QR único para agilizar las inspecciones en carretera."
+ ],
+ "entradilla": "El Ministerio de Agricultura italiano ha puesto en marcha el nuevo Documento Electrónico de Acompañamiento Oleícola Provisional para optimizar el control de las partidas a lo largo de toda la cadena.",
+ "etiquetas": [
+  "trazabilidad",
+  "italia",
+  "normativa",
+  "controles"
+ ],
+ "fecha_publicacion": "2026-12-03",
+ "fuente": {
+  "fecha": "2026-12-03",
+  "nombre": "Mercacei",
+  "titulo": "Italia refuerza la trazabilidad del aceite de oliva a lo largo de la cadena",
+  "url": "https://www.mercacei.com/noticia/66330/actualidad/italia-refuerza-la-trazabilidad-del-aceite-de-oliva-a-lo-largo-de-la-cadena.html"
+ },
+ "redactado_con_ia": true,
+ "slug": "2026-12-03-italia-implanta-el-documento-digital-daop-para-reforzar-la-trazabilidad-del-aove",
+ "titulo": "Italia implanta el documento digital DAOP para reforzar la trazabilidad del AOVE"
+}

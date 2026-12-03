@@ -1,0 +1,46 @@
+{
+ "bloques": [
+  {
+   "texto": "Condiciones de almacenamiento y plazos",
+   "tipo": "subtitulo"
+  },
+  {
+   "texto": "Según recoge Olimerca, el Ministerio de Agricultura, Pesca y Alimentación (MAPA) ha dado luz verde a una medida excepcional para el sector oleícola. Mediante una resolución publicada en el BOE y aprobada por la Dirección General de Producciones y Mercados Agrarios, las almazaras españolas deben apartar el 12% de su producción mensual acumulada durante la presente campaña 2026/27. Este volumen de aceite de oliva, que abarca unas 188.000 toneladas a nivel global, deberá permanecer custodiado en instalaciones propias o ajenas hasta el próximo 30 de septiembre de 2027.",
+   "tipo": "parrafo"
+  },
+  {
+   "texto": "La normativa detalla que el porcentaje se aplica desde la entrada en vigor de la medida sobre la producción declarada de noviembre, excluyendo por tanto el mes de octubre. Aunque la retención es obligatoria, los operadores tienen libertad para decidir qué categoría de aceite destinan a este fin y dónde lo almacenan. Para garantizar el cumplimiento, el MAPA prevé la creación de un grupo técnico de seguimiento y un plan de control que ejecutarán las comunidades autónomas, exigiendo a las almazaras la documentación pertinente y el acceso a inspecciones presenciales. No obstante, la resolución contempla que la medida pueda modificarse a partir del 31 de diciembre de 2026 según evolucione la campaña.",
+   "tipo": "parrafo"
+  },
+  {
+   "texto": "Estabilización ante una gran cosecha",
+   "tipo": "subtitulo"
+  },
+  {
+   "texto": "Esta herramienta de regulación de la oferta se ampara en el artículo 5 de la norma de comercialización de esta campaña y en la normativa europea de la Organización Común de Mercados. Su activación responde al volumen de oferta disponible, ya que las previsiones apuntan a una cosecha de 1.602.596 toneladas —un 23% más que el año anterior—, a lo que se suman unas existencias iniciales de 357.040 toneladas. Con estos datos que superan los umbrales establecidos, el ministerio busca equilibrar el mercado oleícola ante una campaña que se perfila como una de las mayores de la serie histórica.",
+   "tipo": "parrafo"
+  }
+ ],
+ "claves": [
+  "Obligación de retener el 12% de la producción mensual acumulada.",
+  "Afecta a unas 188.000 toneladas de aceite de oliva en total.",
+  "La cosecha prevista alcanza los 1,6 millones de toneladas."
+ ],
+ "entradilla": "El Ministerio de Agricultura ha publicado en el BOE la resolución que obliga a las almazaras a retirar un 12% de su producción para estabilizar el mercado en la campaña 2026/27.",
+ "etiquetas": [
+  "aove",
+  "mercado",
+  "campaña 2026/27",
+  "mapa"
+ ],
+ "fecha_publicacion": "2026-12-03",
+ "fuente": {
+  "fecha": "2026-11-06",
+  "nombre": "Olimerca",
+  "titulo": "El MAPA activa la retirada obligatoria del 12% de la producción de aceite de oliva",
+  "url": "https://www.olimerca.com/noticiadet/el-mapa-activa-la-retirada-obligatoria-del-12-de-la-produccion-de-aceite-de-oliva/62aedf72b1f9aef8a93e611ad13b7acd"
+ },
+ "redactado_con_ia": true,
+ "slug": "2026-12-03-el-mapa-activa-la-retirada-obligatoria-del-12-de-aceite",
+ "titulo": "El MAPA activa la retirada obligatoria del 12% de aceite"
+}

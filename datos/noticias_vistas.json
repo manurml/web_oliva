@@ -1416,7 +1416,7 @@
   }
  },
  "https://www.mercacei.com/noticia/66014/actualidad/la-universidad-de-navarra-impulsa-un-proyecto-para-fomentar-habitos-de-alimentacion-saludable-entre-escolares.html": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-10-28",
    "fuente": "Mercacei",
@@ -1428,7 +1428,7 @@
   }
  },
  "https://www.mercacei.com/noticia/66040/ultima-hora/portugal-convoca-ayudas-por-valor-de-3-millones-de-euros-para-impulsar-la-agricultura-de-precision-en-cultivos-como-el-olivar.html": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-10-30",
    "fuente": "Mercacei",
@@ -1440,7 +1440,7 @@
   }
  },
  "https://www.mercacei.com/noticia/66047/editoriales-/el-aove-se-hace-celebrity.html": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-10-31",
    "fuente": "Mercacei",
@@ -2387,8 +2387,200 @@
    "url": "https://www.mercacei.com/noticia/66274/actualidad/olivea-alza-la-voz-en-granada-en-defensa-del-futuro-y-la-rentabilidad-del-olivar-tradicional-de-la-provincia.html"
   }
  },
- "https://www.oleorevista.com/texto-diario/mostrar/6069058/oro-bailen-preve-batir-record-produccion-aove-premium-campana-2026-2027": {
+ "https://www.mercacei.com/noticia/66277/ultima-hora/la-comunidad-de-madrid-investiga-nuevas-formulas-para-rentabilizar-el-olivar-y-posicionar-sus-aoves-como-referentes-de-calidad.html": {
   "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-26",
+   "fuente": "Mercacei",
+   "orden": 5,
+   "resumen": "La Comunidad de Madrid ha comenzado la cosecha de aceitunas en la Finca La Chimenea donde se espera recoger unos 40.000 kilos de aceitunas. En este espacio, el IMIDRA desarrolla tres líneas de investigación relacionadas con manejo de suelos; estudio de variedades de aceituna de almazara; y estrategias de riego. Según el Gobierno regional, estas investigaciones están contribuyendo a posicionar a la Comunidad de Madrid como una región de referencia en la producción de AOVE.",
+   "texto": "",
+   "titulo": "La Comunidad de Madrid investiga nuevas fórmulas para rentabilizar el olivar y posicionar sus AOVEs como referentes de calidad",
+   "url": "https://www.mercacei.com/noticia/66277/ultima-hora/la-comunidad-de-madrid-investiga-nuevas-formulas-para-rentabilizar-el-olivar-y-posicionar-sus-aoves-como-referentes-de-calidad.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66295/editoriales-/el-futuro-no-pide-permiso.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-30",
+   "fuente": "Mercacei",
+   "orden": 15,
+   "resumen": "El futuro tiene la desagradable costumbre de llegar sin avisar. No solicita audiencia, no espera a que terminemos de debatir y, desde luego, no concede prórrogas a quienes consideran que todavía no ha llegado el momento de cambiar. Simplemente, sucede.",
+   "texto": "",
+   "titulo": "El futuro no pide permiso",
+   "url": "https://www.mercacei.com/noticia/66295/editoriales-/el-futuro-no-pide-permiso.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66304/actualidad/el-valor-de-la-produccion-italiana-de-aceite-de-oliva-con-dop-e-igp-alcanzo-195-millones-de-euros-en-2025.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-30",
+   "fuente": "Mercacei",
+   "orden": 9,
+   "resumen": "El valor de la producción italiana de AOVE con Denominación de Origen Protegida e Indicación Geográfica Protegida se situó en 195 millones de euros en 2025, lo que supone un 0,5% más respecto al año anterior, según un informe del Instituto de Servicio para el Mercado Agrícola Alimentario (Ismea) .",
+   "texto": "",
+   "titulo": "El valor de la producción italiana de aceite de oliva con DOP e IGP alcanzó 195 millones de euros en 2025",
+   "url": "https://www.mercacei.com/noticia/66304/actualidad/el-valor-de-la-produccion-italiana-de-aceite-de-oliva-con-dop-e-igp-alcanzo-195-millones-de-euros-en-2025.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66309/ultima-hora/nuevas-medidas-para-proteger-la-agricultura-ecologica-de-la-ue.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Mercacei",
+   "orden": 12,
+   "resumen": "El Parlamento Europeo (PE) ha dado su visto bueno definitivo a una modificación legislativa para mejorar la protección de los productores europeos de alimentos ecológicos. El texto, acordado previamente por los negociadores de la Eurocámara y del Consejo, reforzará la protección de los consumidores y los productores ecológicos. En concreto, salió adelante con 486 votos a favor, 39 en contra y 140 abstenciones.",
+   "texto": "",
+   "titulo": "Nuevas medidas para proteger la agricultura ecológica de la UE",
+   "url": "https://www.mercacei.com/noticia/66309/ultima-hora/nuevas-medidas-para-proteger-la-agricultura-ecologica-de-la-ue.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66314/empresas/representantes-del-mapa-visitan-indlab-para-conocer-su-experiencia-en-el-analisis-de-mosh-y-moah.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Mercacei",
+   "orden": 14,
+   "resumen": "Representantes del Ministerio de Agricultura, Pesca y Alimentación (MAPA) visitaron el pasado 26 de noviembre las instalaciones de Indlab, referente en el control de la calidad, pureza y seguridad de los aceites vegetales, según destacó el laboratorio. En concreto, conocieron de primera mano cómo trabaja el laboratorio en el control de los hidrocarburos de aceites minerales (MOSH y MOAH) y la experiencia que ha acumulado en su análisis.",
+   "texto": "",
+   "titulo": "Representantes del MAPA visitan Indlab para conocer su experiencia en el análisis de MOSH y MOAH",
+   "url": "https://www.mercacei.com/noticia/66314/empresas/representantes-del-mapa-visitan-indlab-para-conocer-su-experiencia-en-el-analisis-de-mosh-y-moah.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66315/ultima-hora/la-ce-concede-222-millones-de-euros-del-fondo-de-solidaridad-para-ayudar-a-espana-tras-los-incendios-forestales-y-la-sequia.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Mercacei",
+   "orden": 11,
+   "resumen": "La Comisión Europea (CE) ha aprobado pagos anticipados de 22,2 millones de euros a España y 6 millones de euros a Hungría en el marco del Fondo de Solidaridad de la Unión Europea (FSUE) , para que puedan sufragar los gastos urgentes de recuperación y reconstrucción tras los fenómenos extremos ocurridos entre julio y septiembre de 2026.",
+   "texto": "",
+   "titulo": "La CE concede 22,2 millones de euros del Fondo de Solidaridad para ayudar a España tras los incendios forestales y la sequía",
+   "url": "https://www.mercacei.com/noticia/66315/ultima-hora/la-ce-concede-222-millones-de-euros-del-fondo-de-solidaridad-para-ayudar-a-espana-tras-los-incendios-forestales-y-la-sequia.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66318/actualidad/el-territorio-senia-reune-a-expertos-internacionales-para-impulsar-el-oleoturismo-ligado-a-los-olivos-milenarios.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Mercacei",
+   "orden": 7,
+   "resumen": "Desde la Mancomunidad Taula del Sénia y la Asociación Territorio Sénia valoraron \"muy positivamente\" el I Congreso Internacional de Oleoturismo y Gastronomía, celebrado el pasado 27 de noviembre en Ulldecona (Tarragona). Esta primera edición supuso un salto cualitativo para el encuentro anual de productores de aceite de olivos milenarios, que se convirtió en un congreso internacional que reunió a 130 congresistas y dio a conocer las experiencias de siete países del arco mediterráneo -Portugal, Francia, Italia, Grecia, Croacia, Montenegro y Túnez-.",
+   "texto": "",
+   "titulo": "El Territorio Sénia reúne a expertos internacionales para impulsar el oleoturismo ligado a los olivos milenarios",
+   "url": "https://www.mercacei.com/noticia/66318/actualidad/el-territorio-senia-reune-a-expertos-internacionales-para-impulsar-el-oleoturismo-ligado-a-los-olivos-milenarios.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66320/actualidad/agr-by-de-prado-afirma-que-la-incertidumbre-del-mercado-oleicola-obliga-al-sector-a-optimizar-los-costes-de-produccion.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Mercacei",
+   "orden": 4,
+   "resumen": "La empresa cordobesa de plantaciones y viveros de olivar AGR by De Prado considera imprescindible mejorar la eficiencia de las explotaciones en una campaña 2026/27 marcada por el aumento de la producción y la incierta evolución de los precios.",
+   "texto": "",
+   "titulo": "AGR by De Prado afirma que la incertidumbre del mercado oleícola obliga al sector a optimizar los costes de producción",
+   "url": "https://www.mercacei.com/noticia/66320/actualidad/agr-by-de-prado-afirma-que-la-incertidumbre-del-mercado-oleicola-obliga-al-sector-a-optimizar-los-costes-de-produccion.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66322/actualidad/las-exportaciones-mexicanas-de-aceite-de-oliva-crecen-un-45-en-cinco-anos.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Mercacei",
+   "orden": 8,
+   "resumen": "Con Estados Unidos y España como principales destinos, las exportaciones mexicanas de aceite de oliva aumentaron de 8,5 a 12,3 millones de dólares entre 2021 y 2025, lo que significó un incremento del 44,7% por ciento y una tasa media de crecimiento anual (TMCA) del 9,6%.",
+   "texto": "",
+   "titulo": "Las exportaciones mexicanas de aceite de oliva crecen un 45% en cinco años",
+   "url": "https://www.mercacei.com/noticia/66322/actualidad/las-exportaciones-mexicanas-de-aceite-de-oliva-crecen-un-45-en-cinco-anos.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66323/empresas/maschio-gaspardo-iberica-presenta-los-nuevos-planes-de-desarrollo-de-concesionarios-para-2027-en-su-encuentro-anual-en-toledo.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Mercacei",
+   "orden": 13,
+   "resumen": "La compañía hizo balance de su actividad, dio a conocer las iniciativas con las que busca impulsar el crecimiento de su red de distribución en España y Portugal y reconoció la labor de siete concesionarios por sus resultados y trayectoria.",
+   "texto": "",
+   "titulo": "MASCHIO GASPARDO IBÉRICA presenta los nuevos planes de desarrollo de concesionarios para 2027 en su encuentro anual en Toledo",
+   "url": "https://www.mercacei.com/noticia/66323/empresas/maschio-gaspardo-iberica-presenta-los-nuevos-planes-de-desarrollo-de-concesionarios-para-2027-en-su-encuentro-anual-en-toledo.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66328/actualidad/ecotrama-celebra-su-xxv-aniversario-y-reconoce-a-los-mejores-aove-ecologicos-en-sus-premios-internacionales.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Mercacei",
+   "orden": 6,
+   "resumen": "EcoTrama celebró ayer, en el Palacio de la Diputación Provincial de Córdoba, el acto del XXV aniversario de los Premios Internacionales al Aceite de Oliva Virgen Extra Ecológico, organizado por Ecovalia y patrocinado por la Diputación de Córdoba y la Consejería de Agricultura, Pesca, Agua y Desarrollo Rural de la Junta de Andalucía. Más de un centenar de personas, entre profesionales, representantes de almazaras y referentes del sector, se dieron cita en esta edición especial para reconocer la excelencia alcanzada por el AOVE ecológico a lo largo de estos 25 años.",
+   "texto": "",
+   "titulo": "EcoTrama celebra su XXV aniversario y reconoce a los mejores AOVE ecológicos en sus premios internacionales",
+   "url": "https://www.mercacei.com/noticia/66328/actualidad/ecotrama-celebra-su-xxv-aniversario-y-reconoce-a-los-mejores-aove-ecologicos-en-sus-premios-internacionales.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66329/actualidad/dehesa-el-molinillo-une-diversidad-varietal-y-gastronomia-en-su-nuevo-estuche-de-aoves-premium.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Mercacei",
+   "orden": 3,
+   "resumen": "Dehesa El Molinillo ha presentado su nuevo estuche de aceites de oliva vírgenes extra Premium, un pack regalo concebido para descubrir la singularidad de cuatro referencias y disfrutar de sus posibilidades en la cocina. Una propuesta \"que une diversidad varietal y gastronomía en una experiencia para los sentidos\", según ha destacado la firma.",
+   "texto": "",
+   "titulo": "Dehesa El Molinillo une diversidad varietal y gastronomía en su nuevo estuche de AOVEs Premium",
+   "url": "https://www.mercacei.com/noticia/66329/actualidad/dehesa-el-molinillo-une-diversidad-varietal-y-gastronomia-en-su-nuevo-estuche-de-aoves-premium.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66330/actualidad/italia-refuerza-la-trazabilidad-del-aceite-de-oliva-a-lo-largo-de-la-cadena.html": {
+  "estado": "publicada",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Mercacei",
+   "orden": 0,
+   "resumen": "Ya está operativo en el portal SIAN del Ministerio de Agricultura, Soberanía Alimentaria y Forestal de Italia (Masaf) el nuevo Documento Electrónico de Acompañamiento Oleícola Provisional (DAOP), la herramienta digital destinada a reforzar la trazabilidad de los movimientos a lo largo de la cadena oleícola y a hacer aún más eficaz la actividad de las autoridades de control.",
+   "texto": "",
+   "titulo": "Italia refuerza la trazabilidad del aceite de oliva a lo largo de la cadena",
+   "url": "https://www.mercacei.com/noticia/66330/actualidad/italia-refuerza-la-trazabilidad-del-aceite-de-oliva-a-lo-largo-de-la-cadena.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66331/actualidad/el-restaurante-ama-de-conde-de-benalua-recibe-su-primer-solete-de-la-guia-repsol.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Mercacei",
+   "orden": 1,
+   "resumen": "AMA, La Cocina de Amarga y Pica , ha recibido su primer Solete de la Guía Repsol en la categoría de restaurante. Este reconocimiento supone un importante respaldo al proyecto gastronómico impulsado por Conde de Benalúa , que nació con el propósito de poner en valor el aceite de oliva virgen extra a través de la gastronomía y desde su propio lugar de origen, según ha subrayado la cooperativa.",
+   "texto": "",
+   "titulo": "El restaurante AMA de Conde de Benalúa recibe su primer Solete de la Guía Repsol",
+   "url": "https://www.mercacei.com/noticia/66331/actualidad/el-restaurante-ama-de-conde-de-benalua-recibe-su-primer-solete-de-la-guia-repsol.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66332/ultima-hora/eurecat-prueba-con-exito-el-uso-de-biochar-para-proteger-y-regenerar-los-suelos-de-cultivos-como-el-olivar.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Mercacei",
+   "orden": 10,
+   "resumen": "El centro tecnológico Eurecat ha obtenido resultados favorables en la aplicación del biochar, un material rico en carbono obtenido mediante procesos de transformación termoquímica de biomasa, para mejorar las propiedades físicas, químicas y biológicas del suelo, favorecer la retención de agua y contribuir al almacenamiento de carbono, además de explorar nuevas oportunidades para la descontaminación ambiental.",
+   "texto": "",
+   "titulo": "Eurecat prueba con éxito el uso de biochar para proteger y regenerar los suelos de cultivos como el olivar",
+   "url": "https://www.mercacei.com/noticia/66332/ultima-hora/eurecat-prueba-con-exito-el-uso-de-biochar-para-proteger-y-regenerar-los-suelos-de-cultivos-como-el-olivar.html"
+  }
+ },
+ "https://www.mercacei.com/noticia/66333/actualidad/el-plazo-para-participar-en-el-xxv-premio-internacional-expoliva-a-la-calidad-de-los-aoves-finalizara-el-31-de-diciembre.html": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Mercacei",
+   "orden": 2,
+   "resumen": "La Fundación del Olivar tiene abierta la convocatoria para participar en el XXV Premio Internacional Expoliva a la Calidad de los Aceites de Oliva Vírgenes Extra de la campaña 2026/27. El plazo máximo para cumplimentar la solicitud de participación será el próximo 31 de diciembre.",
+   "texto": "",
+   "titulo": "El plazo para participar en el XXV Premio Internacional Expoliva a la Calidad de los AOVEs finalizará el 31 de diciembre",
+   "url": "https://www.mercacei.com/noticia/66333/actualidad/el-plazo-para-participar-en-el-xxv-premio-internacional-expoliva-a-la-calidad-de-los-aoves-finalizara-el-31-de-diciembre.html"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6069058/oro-bailen-preve-batir-record-produccion-aove-premium-campana-2026-2027": {
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-10-28",
    "fuente": "Óleo Revista",
@@ -2400,7 +2592,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6069311/planas-anuncia-primera-semana-noviembre-decision-sobre-norma-comercializacion-aceite-oliva": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-10-28",
    "fuente": "Óleo Revista",
@@ -2412,7 +2604,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6071107/biocultura-madrid-2026-reunira-16-almazaras-ecologicas-mejores-aove": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-10-29",
    "fuente": "Óleo Revista",
@@ -2424,7 +2616,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6071127/marango-drones-incorpora-olivar-aceite-impulsar-agricultura-precision-jaen": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-10-29",
    "fuente": "Óleo Revista",
@@ -2436,7 +2628,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6071221/deoleo-revalida-platino-ecovadis-92-puntos-mejora-evaluacion-sostenibilidad": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-10-29",
    "fuente": "Óleo Revista",
@@ -2448,7 +2640,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6071236/dop-estepa-preve-producir-40-millones-kilos-aceite-campana-2026-2027": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-10-29",
    "fuente": "Óleo Revista",
@@ -2460,7 +2652,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6071258/revision-cientifica-destaca-papel-dieta-mediterranea-obesidad-infantil": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-10-29",
    "fuente": "Óleo Revista",
@@ -2472,7 +2664,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6072386/agq-labs-obtiene-acreditacion-enac-panel-cata-aceite-oliva": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-11-01",
    "fuente": "Óleo Revista",
@@ -2484,7 +2676,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6072530/manuel-granado-nuevo-gerente-operaciones-riesgos-john-deere-financial-espana-portugal": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-11-01",
    "fuente": "Óleo Revista",
@@ -2496,7 +2688,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6072547/aceituna-manzanilla-sevilla-avanza-hacia-reconocimiento-como-igp-europa": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-11-01",
    "fuente": "Óleo Revista",
@@ -2508,7 +2700,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6072578/aceites-oliva-espana-lleva-diversidad-aove-masterchef-celebrity-legends": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-11-01",
    "fuente": "Óleo Revista",
@@ -2520,7 +2712,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6072648/agricultura-publica-norma-comercializacion-aceite-oliva-campana-2026-2027": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-11-01",
    "fuente": "Óleo Revista",
@@ -2532,7 +2724,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6072744/italia-suma-nueva-dop-aceituna-alta-daunia-ligada-variedad-peranzana": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-11-02",
    "fuente": "Óleo Revista",
@@ -2544,7 +2736,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6072762/progreso-preve-recoger-10-millones-kilos-aceituna-adelanta-inicio-campana": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-11-02",
    "fuente": "Óleo Revista",
@@ -2556,7 +2748,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6072774/nueva-bodega-2083-toneladas-refuerza-capacidad-almacenamiento-puricon-sca": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-11-02",
    "fuente": "Óleo Revista",
@@ -2568,7 +2760,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6072790/comite-asesor-coi-aborda-previsiones-oleicolas-presenta-calculadora-balance-carbono": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-11-02",
    "fuente": "Óleo Revista",
@@ -2580,7 +2772,7 @@
   }
  },
  "https://www.oleorevista.com/texto-diario/mostrar/6072805/ue-eleva-superavit-agroalimentario-hasta-34700-millones-euros": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-11-02",
    "fuente": "Óleo Revista",
@@ -3635,6 +3827,306 @@
    "url": "https://www.oleorevista.com/texto-diario/mostrar/6107983/tunez-eleva-474-exportaciones-aceite-oliva-campana-2025-2026-hasta-413100-toneladas"
   }
  },
+ "https://www.oleorevista.com/texto-diario/mostrar/6110369/aceites-sandua-presenta-nuevos-aoves-apuesta-innovacion-fritura": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-26",
+   "fuente": "Óleo Revista",
+   "orden": 24,
+   "resumen": "Renueva su imagen y amplía su gama de aceites para fritura profesional",
+   "texto": "",
+   "titulo": "Aceites Sandúa presenta sus nuevos AOVEs y apuesta por la innovación en fritura",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6110369/aceites-sandua-presenta-nuevos-aoves-apuesta-innovacion-fritura"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6110403/agrosevilla-oleoestepa-dop-estepa-impulsan-digitalizacion-cooperativas-demetria": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-26",
+   "fuente": "Óleo Revista",
+   "orden": 23,
+   "resumen": "Las tres entidades han firmado un acuerdo marco con Demetra Agritech",
+   "texto": "",
+   "titulo": "Agrosevilla, Oleoestepa y la DOP Estepa impulsan la digitalización de sus cooperativas con DemetrIA",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6110403/agrosevilla-oleoestepa-dop-estepa-impulsan-digitalizacion-cooperativas-demetria"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6110468/superavit-agroalimentario-ue-alcanza-39600-millones-euros-hasta-septiembre": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-26",
+   "fuente": "Óleo Revista",
+   "orden": 22,
+   "resumen": "El aceite de oliva y las aceitunas de mesa reducen sus exportaciones un 9%",
+   "texto": "",
+   "titulo": "El superávit agroalimentario de la UE alcanza los 39.600 millones de euros hasta septiembre",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6110468/superavit-agroalimentario-ue-alcanza-39600-millones-euros-hasta-septiembre"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6111235/biocultura-madrid-reivindica-papel-alimentacion-ecologica-recibe-reina-letizia": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-29",
+   "fuente": "Óleo Revista",
+   "orden": 21,
+   "resumen": "La 42ª edición de la feria reúne en Ifema a empresas de alimentación ecológica, cosmética certificada, moda sostenible y estilo de vida saludable",
+   "texto": "",
+   "titulo": "BioCultura Madrid reivindica el papel de la alimentación ecológica y recibe a la reina Letizia",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6111235/biocultura-madrid-reivindica-papel-alimentacion-ecologica-recibe-reina-letizia"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6111273/alberto-pato-asume-direccion-gastronomica-ama-cocina-amarga-pica": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-29",
+   "fuente": "Óleo Revista",
+   "orden": 20,
+   "resumen": "Su llegada refuerza la apuesta por una cocina en la que el aceite de oliva virgen extra (AOVE) ocupa un papel protagonista",
+   "texto": "",
+   "titulo": "Alberto Pato asume la dirección gastronómica de AMA La Cocina de Amarga y Pica",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6111273/alberto-pato-asume-direccion-gastronomica-ama-cocina-amarga-pica"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6111302/pago-valdecuevas-finaliza-cosecha-olivar-altura-valladolid": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-29",
+   "fuente": "Óleo Revista",
+   "orden": 19,
+   "resumen": "La almazara ha completado la recolección, iniciada en la tercera semana de octubre, antes de la llegada de las lluvias",
+   "texto": "",
+   "titulo": "Pago de Valdecuevas finaliza la cosecha de su olivar de altura en Valladolid",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6111302/pago-valdecuevas-finaliza-cosecha-olivar-altura-valladolid"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6111332/grandes-pagos-olivar-suma-manifiesto-lisboa-impulsar-papel-aove-salud": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-29",
+   "fuente": "Óleo Revista",
+   "orden": 18,
+   "resumen": "La iniciativa, promovida tras el Olive Oil World Congress 2026, reúne ya a más de 85 organizaciones de 23 países y cuatro continentes",
+   "texto": "",
+   "titulo": "Grandes Pagos de Olivar se suma al Manifiesto de Lisboa para impulsar el papel del AOVE en la salud",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6111332/grandes-pagos-olivar-suma-manifiesto-lisboa-impulsar-papel-aove-salud"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6111512/gestion-agua-puede-influir-disponibilidad-tanto-como-cambio-climatico-segun-estudio-upm": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-29",
+   "fuente": "Óleo Revista",
+   "orden": 17,
+   "resumen": "Impacto de las políticas de gestión también determinan los recursos disponibles",
+   "texto": "",
+   "titulo": "La gestión del agua puede influir en su disponibilidad tanto como el cambio climático, según un estudio de la UPM",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6111512/gestion-agua-puede-influir-disponibilidad-tanto-como-cambio-climatico-segun-estudio-upm"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6114370/poder-adquisitivo-espana-alcanza-20963-euros-habitante-solo-190-euros-media-europea": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-30",
+   "fuente": "Óleo Revista",
+   "orden": 16,
+   "resumen": "Gipuzkoa vuelve a liderar la clasificación nacional, con 27.387 euros per cápita, mientras Barcelona pierde dos posiciones y cae hasta el séptimo puesto",
+   "texto": "",
+   "titulo": "El poder adquisitivo en España alcanza los 20.963 euros por habitante, a solo 190 euros de la media europea",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6114370/poder-adquisitivo-espana-alcanza-20963-euros-habitante-solo-190-euros-media-europea"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6114448/canoliva-renueva-imagen-gama-aceites-oliva-virgen-extra": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-30",
+   "fuente": "Óleo Revista",
+   "orden": 15,
+   "resumen": "Una nueva imagen para cada personalidad",
+   "texto": "",
+   "titulo": "Canoliva renueva la imagen de su gama de aceites de oliva virgen extra",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6114448/canoliva-renueva-imagen-gama-aceites-oliva-virgen-extra"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6114509/mexico-aumenta-447-exportaciones-aceite-oliva-cinco-anos": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-30",
+   "fuente": "Óleo Revista",
+   "orden": 14,
+   "resumen": "Las ventas exteriores mexicanas alcanzaron los 12,3 millones de dólares en 2025, frente a los 8,5 millones de 2021",
+   "texto": "",
+   "titulo": "México aumenta un 44,7% sus exportaciones de aceite de oliva en cinco años",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6114509/mexico-aumenta-447-exportaciones-aceite-oliva-cinco-anos"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6114558/portugal-preve-aumentar-10-productividad-aceituna-campana-2026-2027": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-30",
+   "fuente": "Óleo Revista",
+   "orden": 13,
+   "resumen": "El país produjo cerca de 1,29 millones de toneladas de aceituna en 2025 y cuenta con 380.880 hectáreas de olivar",
+   "texto": "",
+   "titulo": "Portugal prevé aumentar un 10% la productividad de aceituna en la campaña 2026/2027",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6114558/portugal-preve-aumentar-10-productividad-aceituna-campana-2026-2027"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6114596/gobierno-eleva-15-reduccion-rendimiento-neto-agrario-campana-renta-2027": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-30",
+   "fuente": "Óleo Revista",
+   "orden": 12,
+   "resumen": "La medida beneficiará a aproximadamente 800.000 agricultores y ganaderos que tributan por el método de estimación objetiva del IRPF",
+   "texto": "",
+   "titulo": "El Gobierno eleva al 15 % la reducción del rendimiento neto agrario en la campaña de la renta de 2027",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6114596/gobierno-eleva-15-reduccion-rendimiento-neto-agrario-campana-renta-2027"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6116085/aedyr-real-instituto-elcano-refuerzan-cooperacion-impulsar-seguridad-hidrica": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Óleo Revista",
+   "orden": 11,
+   "resumen": "La desalación y la reutilización, en el centro del análisis estratégico sobre el agua",
+   "texto": "",
+   "titulo": "AEDyR y el Real Instituto Elcano refuerzan su cooperación para impulsar la seguridad hídrica",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6116085/aedyr-real-instituto-elcano-refuerzan-cooperacion-impulsar-seguridad-hidrica"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6116099/interoleo-amplia-implantacion-castilla-mancha-incorporacion-mureda-alimentacion": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Óleo Revista",
+   "orden": 10,
+   "resumen": "La incorporación amplía la oferta de aceite de oliva virgen extra ecológico del grupo y refuerza su implantación fuera de Andalucía",
+   "texto": "",
+   "titulo": "Interóleo amplía su implantación en Castilla-La Mancha con la incorporación de Mureda Alimentación",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6116099/interoleo-amplia-implantacion-castilla-mancha-incorporacion-mureda-alimentacion"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6116118/aldino-zeppelli-ceo-pieralisi-maip-distinguido-contribucion-innovacion-tecnologica-sector-oleicola": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Óleo Revista",
+   "orden": 9,
+   "resumen": "Premio Pietro Ravanas en la edición 2026",
+   "texto": "",
+   "titulo": "Aldino Zeppelli, CEO de Pieralisi MAIP, distinguido por su contribución a la innovación tecnológica en el sector oleícola",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6116118/aldino-zeppelli-ceo-pieralisi-maip-distinguido-contribucion-innovacion-tecnologica-sector-oleicola"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6116128/sector-oleicola-gana-peso-canarias-nuevas-producciones-almazaras-proyectos-cooperativos": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Óleo Revista",
+   "orden": 8,
+   "resumen": "El aceite de oliva, una oportunidad para diversificar el campo canario",
+   "texto": "",
+   "titulo": "El sector oleícola gana peso en Canarias con nuevas producciones, almazaras y proyectos cooperativos",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6116128/sector-oleicola-gana-peso-canarias-nuevas-producciones-almazaras-proyectos-cooperativos"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6116186/blockchain-analisis-instrumental-alian-transformar-trazabilidad-aceite-oliva": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Óleo Revista",
+   "orden": 7,
+   "resumen": "Grupo Operativo BC-OLIVE",
+   "texto": "",
+   "titulo": "Blockchain y análisis instrumental se alían para transformar la trazabilidad del aceite de oliva",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6116186/blockchain-analisis-instrumental-alian-transformar-trazabilidad-aceite-oliva"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6117753/-editada-andalucia-oleotourism-awards-celebran-segunda-edicion-nuevas-categorias-reconocer-oferta-oleoturistica": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Óleo Revista",
+   "orden": 6,
+   "resumen": "La convocatoria y permanecerá disponible hasta el 4 de enero de 2027",
+   "texto": "",
+   "titulo": "Los Andalucía OleoTourism Awards celebran su segunda edición con nuevas categorías para reconocer la oferta oleoturística",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6117753/-editada-andalucia-oleotourism-awards-celebran-segunda-edicion-nuevas-categorias-reconocer-oferta-oleoturistica"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6117816/costes-produccion-olivar-aumentan-57-seis-anos-presionan-rentabilidad-sector": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Óleo Revista",
+   "orden": 5,
+   "resumen": "AGR by De Prado advierte de la importancia de optimizar costes ante la incertidumbre del mercado del aceite de oliva",
+   "texto": "",
+   "titulo": "Los costes de producción del olivar aumentan un 57 % en seis años y presionan la rentabilidad del sector",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6117816/costes-produccion-olivar-aumentan-57-seis-anos-presionan-rentabilidad-sector"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6117897/interaceituna-convoca-concurso-medir-resultados-campana-promocion-aceitunas-estados-unidos": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Óleo Revista",
+   "orden": 4,
+   "resumen": "Las empresas interesadas podrán presentar sus candidaturas hasta el 15 de enero de 2027",
+   "texto": "",
+   "titulo": "INTERACEITUNA convoca un concurso para medir los resultados de la campaña de promoción de aceitunas en Estados Unidos",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6117897/interaceituna-convoca-concurso-medir-resultados-campana-promocion-aceitunas-estados-unidos"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6117929/italia-grecia-refuerzan-colaboracion-impulsar-calidad-promocion-internacional-aceite-oliva-virgen-extra": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Óleo Revista",
+   "orden": 3,
+   "resumen": "Colaboración de más de 15 años entre Italia Olivícola y varias cooperativas griegas",
+   "texto": "",
+   "titulo": "Italia y Grecia refuerzan su colaboración para impulsar la calidad y promoción internacional del aceite de oliva virgen extra",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6117929/italia-grecia-refuerzan-colaboracion-impulsar-calidad-promocion-internacional-aceite-oliva-virgen-extra"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6117960/revision-sistematica-analiza-efectos-aceite-oliva-derivados-rendimiento-deportivo": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Óleo Revista",
+   "orden": 2,
+   "resumen": "El ácido maslínico se asocia con una menor percepción de fatiga y dolor muscular en determinados contextos de ejercicio",
+   "texto": "",
+   "titulo": "Una revisión sistemática analiza los efectos del aceite de oliva y sus derivados en el rendimiento deportivo",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6117960/revision-sistematica-analiza-efectos-aceite-oliva-derivados-rendimiento-deportivo"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6119776/catorce-mujeres-protagonizan-reconocimiento-tradicion-olivarera-rioja-alavesa": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Óleo Revista",
+   "orden": 0,
+   "resumen": "Reivindica su contribución al desarrollo del sector",
+   "texto": "",
+   "titulo": "Catorce mujeres protagonizan el reconocimiento a la tradición olivarera de Rioja Alavesa",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6119776/catorce-mujeres-protagonizan-reconocimiento-tradicion-olivarera-rioja-alavesa"
+  }
+ },
+ "https://www.oleorevista.com/texto-diario/mostrar/6120007/criterios-clave-elegir-scrap-envases-reducir-riesgos-cumplimiento": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Óleo Revista",
+   "orden": 1,
+   "resumen": "La cobertura de las distintas categorías de envases, la gestión administrativa y el apoyo especializado son aspectos esenciales para valorar qué sistema colectivo se adapta mejor a cada empresa",
+   "texto": "",
+   "titulo": "Criterios clave para elegir tu SCRAP de envases y reducir riesgos de cumplimiento",
+   "url": "https://www.oleorevista.com/texto-diario/mostrar/6120007/criterios-clave-elegir-scrap-envases-reducir-riesgos-cumplimiento"
+  }
+ },
  "https://www.olimerca.com/noticiadet/-coldiretti-puglia-solicita-mas-vigilancia-ante-la-expansion-de-la-xylella/e385135ae4086d5cb7b30e49dcca2d71": {
   "estado": "candidata",
   "noticia": {
@@ -3645,6 +4137,18 @@
    "texto": "",
    "titulo": "Coldiretti Puglia solicita más vigilancia ante la expansión de la Xylella",
    "url": "https://www.olimerca.com/noticiadet/-coldiretti-puglia-solicita-mas-vigilancia-ante-la-expansion-de-la-xylella/e385135ae4086d5cb7b30e49dcca2d71"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/-mureda-alimentacion-nuevo-socio-de-interoleo/acf3da1905fd57e340a50efc868adf06": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Olimerca",
+   "orden": 17,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Mureda Alimentación, nuevo socio de Interóleo",
+   "url": "https://www.olimerca.com/noticiadet/-mureda-alimentacion-nuevo-socio-de-interoleo/acf3da1905fd57e340a50efc868adf06"
   }
  },
  "https://www.olimerca.com/noticiadet/180-profesionales-japoneses-descubren-el-aove-y-las-aceitunas-andaluzas/505b7fb106f9881af074d9fa8ccb6bab": {
@@ -3719,6 +4223,18 @@
    "url": "https://www.olimerca.com/noticiadet/aimplas-desarrollara-fertilizantes-biodegradables-/f371c390a2b16cb35506dc6c345ffb3f"
   }
  },
+ "https://www.olimerca.com/noticiadet/alfa-laval-y-desmet-unen-fuerzas/48129e7bfbf37583330aa3053ed25599": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Olimerca",
+   "orden": 11,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Alfa Laval y Desmet unen fuerzas",
+   "url": "https://www.olimerca.com/noticiadet/alfa-laval-y-desmet-unen-fuerzas/48129e7bfbf37583330aa3053ed25599"
+  }
+ },
  "https://www.olimerca.com/noticiadet/almazaras-tunecinas-crean-una-marca-para-visibilizar-el-aceite-de-olivaen-el-exterior/6f0c8d0a4ea6d7ff9a19cdf5e58cea35": {
   "estado": "antigua",
   "noticia": {
@@ -3779,6 +4295,18 @@
    "url": "https://www.olimerca.com/noticiadet/andalucia-y-portugal-impulsan-la-digitalizacion-de-sus-pymes-rurales/50897b357f88e13b73fdea16ccad840a"
   }
  },
+ "https://www.olimerca.com/noticiadet/antes-de-invertir-en-valorizar-su-hueso-de-aceituna-haga-cuentas/ff3527645c1c30d439b47eb1fbfd054b": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Olimerca",
+   "orden": 9,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Antes de invertir en valorizar su hueso de aceituna, haga cuentas",
+   "url": "https://www.olimerca.com/noticiadet/antes-de-invertir-en-valorizar-su-hueso-de-aceituna-haga-cuentas/ff3527645c1c30d439b47eb1fbfd054b"
+  }
+ },
  "https://www.olimerca.com/noticiadet/antonio-jesus-jimenez-asume-la-presidencia-de-oleand-manzanilla-olive/750433d866ff319ea3ade8b9ff6974d7": {
   "estado": "candidata",
   "noticia": {
@@ -3789,6 +4317,18 @@
    "texto": "",
    "titulo": "Antonio Jesús Jiménez asume la presidencia de Oleand Manzanilla Olive",
    "url": "https://www.olimerca.com/noticiadet/antonio-jesus-jimenez-asume-la-presidencia-de-oleand-manzanilla-olive/750433d866ff319ea3ade8b9ff6974d7"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/aragon-abre-el-plazo-de-aportaciones-a-la-futura-ley-de-agricultura-profesional/a3cadec31626c24fd2359d994c39dd52": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Olimerca",
+   "orden": 4,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Aragón abre el plazo de aportaciones a la futura Ley de Agricultura Profesional",
+   "url": "https://www.olimerca.com/noticiadet/aragon-abre-el-plazo-de-aportaciones-a-la-futura-ley-de-agricultura-profesional/a3cadec31626c24fd2359d994c39dd52"
   }
  },
  "https://www.olimerca.com/noticiadet/aragon-compensa-el-aumento-de-los-costes-de-fertilizantes-y-energia-en-el-sector-agrario/ac0f406ea7ae052ded571fd358c1322f": {
@@ -3803,6 +4343,18 @@
    "url": "https://www.olimerca.com/noticiadet/aragon-compensa-el-aumento-de-los-costes-de-fertilizantes-y-energia-en-el-sector-agrario/ac0f406ea7ae052ded571fd358c1322f"
   }
  },
+ "https://www.olimerca.com/noticiadet/argentina-aumenta-un-427-la-produccion-de-aceite-de-oliva-/ab3164f8c471b0163a85a86f9b434cca": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Olimerca",
+   "orden": 12,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Argentina aumenta un 42,7% la producción de aceite de oliva",
+   "url": "https://www.olimerca.com/noticiadet/argentina-aumenta-un-427-la-produccion-de-aceite-de-oliva-/ab3164f8c471b0163a85a86f9b434cca"
+  }
+ },
  "https://www.olimerca.com/noticiadet/badajoz-convoca-su-x-cata-concurso-de-aceites-de-oliva-virgen-extra-/15797cbd3428917208db4505f0b5b65d": {
   "estado": "candidata",
   "noticia": {
@@ -3813,6 +4365,18 @@
    "texto": "",
    "titulo": "Badajoz convoca su X Cata-Concurso de Aceites de Oliva Virgen Extra",
    "url": "https://www.olimerca.com/noticiadet/badajoz-convoca-su-x-cata-concurso-de-aceites-de-oliva-virgen-extra-/15797cbd3428917208db4505f0b5b65d"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/balance-positivo-de-las-inspecciones-de-la-aica-en-el-sector-del-aceite-de-oliva/2603dd217592d05cf45dde3224217523": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Olimerca",
+   "orden": 20,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Balance positivo de las inspecciones de la AICA en el sector del aceite de oliva",
+   "url": "https://www.olimerca.com/noticiadet/balance-positivo-de-las-inspecciones-de-la-aica-en-el-sector-del-aceite-de-oliva/2603dd217592d05cf45dde3224217523"
   }
  },
  "https://www.olimerca.com/noticiadet/baleares-pide-su-exclusion-de-la-retirada-obligatoria-delaceite-/bbfdbc6cccf479c21941478cffcbc6d6": {
@@ -3837,6 +4401,18 @@
    "texto": "",
    "titulo": "BIOM desarrolla soluciones biotecnológicas contra enfermedades del olivar",
    "url": "https://www.olimerca.com/noticiadet/biom-desarrolla-soluciones-biotecnologicas-contra-enfermedades-del-olivar/e0149da8a673a7152d265bf7ed73d6fe"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/blockchain-para-mejorar-la-trazabilidad-del-aceite-de-oliva-a-granel-/730f57638a7ab3be248e3969c87259e7": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Olimerca",
+   "orden": 8,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Blockchain para mejorar la trazabilidad del aceite de oliva a granel",
+   "url": "https://www.olimerca.com/noticiadet/blockchain-para-mejorar-la-trazabilidad-del-aceite-de-oliva-a-granel-/730f57638a7ab3be248e3969c87259e7"
   }
  },
  "https://www.olimerca.com/noticiadet/buen-comportamiento-de-las-salidas-de-aceite-de-oliva-en-julio/aa5a4ef51bedd84a6a42365880a6b15d": {
@@ -3947,6 +4523,18 @@
    "url": "https://www.olimerca.com/noticiadet/convocado-el-xxv-premio-internacional-a-la-calidad-de-los-aoves--expoliva/fdc3d1f615cc14f22f160ca2a7e2fb8e"
   }
  },
+ "https://www.olimerca.com/noticiadet/convocados-los-ii-premios-oleoturismo-andalucia/54e76d8aa9eb1b338f97e3c9612e66ba": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Olimerca",
+   "orden": 19,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Convocados los II Premios OleoTurismo Andalucía",
+   "url": "https://www.olimerca.com/noticiadet/convocados-los-ii-premios-oleoturismo-andalucia/54e76d8aa9eb1b338f97e3c9612e66ba"
+  }
+ },
  "https://www.olimerca.com/noticiadet/cooperativas-celebra-la-activacion-de-la-retirada-de-aceite-de-oliva/943d440b27c94c6e5544eb8ac3217f54": {
   "estado": "candidata",
   "noticia": {
@@ -3969,6 +4557,18 @@
    "texto": "",
    "titulo": "Crisis del aceite de oliva en Italia: cierran las almazaras en señal de protesta",
    "url": "https://www.olimerca.com/noticiadet/crisis-del-aceite-de-oliva-en-italia-cierran-las-almazaras-en-senal-de-protesta/b377840855ae1e9e9ded48713bb4957e"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/dcoop-mejora-la-operativa-de-la-campana-202627/36c194e968d676fc033b3a86e940df73": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Olimerca",
+   "orden": 2,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Dcoop mejora la operativa de la campaña 2026/27",
+   "url": "https://www.olimerca.com/noticiadet/dcoop-mejora-la-operativa-de-la-campana-202627/36c194e968d676fc033b3a86e940df73"
   }
  },
  "https://www.olimerca.com/noticiadet/dcoop-premia-los-mejores-aoves-tempranos-202627/6a80bfa35d7e8e5493c7d813e49ae599": {
@@ -3996,7 +4596,7 @@
   }
  },
  "https://www.olimerca.com/noticiadet/deoleo-estaria-estudiando-ofertas-dupla-vii/4013b72c64c59c906b2289f58607e182": {
-  "estado": "candidata",
+  "estado": "antigua",
   "noticia": {
    "fecha": "2026-10-30",
    "fuente": "Olimerca",
@@ -4017,6 +4617,18 @@
    "texto": "",
    "titulo": "Deoleo firma su venta con Acesur y Dcoop",
    "url": "https://www.olimerca.com/noticiadet/deoleofirma-su-venta-con-acesur-y-dcoop/e0071b3b81ba9a30376724dcd4aa04d9"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/el-24-de-los-agricultores-autonomos-andaluces-tiene-menos-de-40-anos/8178e451d144f463843374906fd4907e": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Olimerca",
+   "orden": 1,
+   "resumen": "",
+   "texto": "",
+   "titulo": "El 24% de los agricultores autónomos andaluces tiene menos de 40 años",
+   "url": "https://www.olimerca.com/noticiadet/el-24-de-los-agricultores-autonomos-andaluces-tiene-menos-de-40-anos/8178e451d144f463843374906fd4907e"
   }
  },
  "https://www.olimerca.com/noticiadet/el-aceite-de-oliva-lampante-marca-la-evolucion-de-los-precios-en-origen/3eff557a8c215b42c445a27a22fcd7a3": {
@@ -4091,6 +4703,18 @@
    "url": "https://www.olimerca.com/noticiadet/el-aove-oro-de-canava-divulga-los-proyectos-cientificos-de-la-uja/c851babb49b60700c9b1a5a613b9fb12"
   }
  },
+ "https://www.olimerca.com/noticiadet/el-coi-aborda-las-prioridades-de-cooperacion-y-el-presupuesto-para-2027-/32c53bcfb9990c861bfe9934f1556e6c": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Olimerca",
+   "orden": 0,
+   "resumen": "",
+   "texto": "",
+   "titulo": "El COI aborda las prioridades de cooperación y el presupuesto para 2027",
+   "url": "https://www.olimerca.com/noticiadet/el-coi-aborda-las-prioridades-de-cooperacion-y-el-presupuesto-para-2027-/32c53bcfb9990c861bfe9934f1556e6c"
+  }
+ },
  "https://www.olimerca.com/noticiadet/el-coi-da-la-bienvenida-a-pakistan/5002dd1fb1afca02d41d4b3db4b39c82": {
   "estado": "candidata",
   "noticia": {
@@ -4139,8 +4763,32 @@
    "url": "https://www.olimerca.com/noticiadet/el-gran-consumo-continua-creciendo-y-eleva-sus-ventas-un-48/687d2c53d301c8f72dbea1828818ec1f"
   }
  },
- "https://www.olimerca.com/noticiadet/el-mapa-activa-la-retirada-obligatoria-del-12-de-la-produccion-de-aceite-de-oliva/62aedf72b1f9aef8a93e611ad13b7acd": {
+ "https://www.olimerca.com/noticiadet/el-ingeniero-aldino-zeppell-premio-a-la-innovacion-en-el-sector-oleicola/a275d20ea73d122de9fbab45f5aa8bf5": {
   "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Olimerca",
+   "orden": 18,
+   "resumen": "",
+   "texto": "",
+   "titulo": "El ingeniero Aldino Zeppell, premio a la innovación en el sector oleícola",
+   "url": "https://www.olimerca.com/noticiadet/el-ingeniero-aldino-zeppell-premio-a-la-innovacion-en-el-sector-oleicola/a275d20ea73d122de9fbab45f5aa8bf5"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/el-mapa-abona-el-segundo-pago-de-ayudas-para-la-compra-de-fertilizantes/92608e0022619b8445d2dd067ccdc9ba": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Olimerca",
+   "orden": 3,
+   "resumen": "",
+   "texto": "",
+   "titulo": "El MAPA abona el segundo pago de ayudas para la compra de fertilizantes",
+   "url": "https://www.olimerca.com/noticiadet/el-mapa-abona-el-segundo-pago-de-ayudas-para-la-compra-de-fertilizantes/92608e0022619b8445d2dd067ccdc9ba"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/el-mapa-activa-la-retirada-obligatoria-del-12-de-la-produccion-de-aceite-de-oliva/62aedf72b1f9aef8a93e611ad13b7acd": {
+  "estado": "publicada",
   "noticia": {
    "fecha": "2026-11-06",
    "fuente": "Olimerca",
@@ -4307,6 +4955,18 @@
    "url": "https://www.olimerca.com/noticiadet/hacienda-aprueba-una-reduccion-fiscal-del-10-para-agricultores-en-modulos-2027/95f18f63a0ac712ee0ecb3e5bcfbf5ed"
   }
  },
+ "https://www.olimerca.com/noticiadet/huelva-busca-los-mejores-aoves-de-la-provincia/8a6eae0dadfb0eb79474afcc4dd7b010": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Olimerca",
+   "orden": 15,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Huelva busca los mejores AOVEs de la provincia",
+   "url": "https://www.olimerca.com/noticiadet/huelva-busca-los-mejores-aoves-de-la-provincia/8a6eae0dadfb0eb79474afcc4dd7b010"
+  }
+ },
  "https://www.olimerca.com/noticiadet/impulso-a-la-innovacion-agroalimentaria-en-la-provincia-en-caceres/5f3a31fc240024b01b4405c2e03fd6f5": {
   "estado": "candidata",
   "noticia": {
@@ -4317,6 +4977,30 @@
    "texto": "",
    "titulo": "Impulso a la innovación agroalimentaria en la provincia en Cáceres",
    "url": "https://www.olimerca.com/noticiadet/impulso-a-la-innovacion-agroalimentaria-en-la-provincia-en-caceres/5f3a31fc240024b01b4405c2e03fd6f5"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/indlab-muestra-al-mapa-su-apuesta-por-el-control-de-mosh-y-moah-en-aceites-/bfd82f6088413a6c8d8d33371e5eb81c": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Olimerca",
+   "orden": 16,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Indlab muestra al MAPA su apuesta por el control de MOSH y MOAH en aceites",
+   "url": "https://www.olimerca.com/noticiadet/indlab-muestra-al-mapa-su-apuesta-por-el-control-de-mosh-y-moah-en-aceites-/bfd82f6088413a6c8d8d33371e5eb81c"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/interaceituna-busca-agencia-/34772e93a11eac62c769bdb1af2c4b97": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Olimerca",
+   "orden": 6,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Interaceituna busca agencia",
+   "url": "https://www.olimerca.com/noticiadet/interaceituna-busca-agencia-/34772e93a11eac62c769bdb1af2c4b97"
   }
  },
  "https://www.olimerca.com/noticiadet/interoleo-mantiene-su-compromiso-con-la-calidad-y-seguridad-alimentaria/0cee350973971374b468b558d056941d": {
@@ -4511,6 +5195,18 @@
    "url": "https://www.olimerca.com/noticiadet/la-diputacion-de-cordoba-reafirma-su-compromiso-con-el-sector-oleicola-/3b17959e71d0dc56dc2e7df63b428ec6"
   }
  },
+ "https://www.olimerca.com/noticiadet/la-distribucion-le-pone-facil-al-consumidor-la-compra-de-aove/e63e351a6ccdbcf1f61554a3316037b5": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Olimerca",
+   "orden": 7,
+   "resumen": "",
+   "texto": "",
+   "titulo": "La distribución le pone fácil al consumidor la compra de AOVE",
+   "url": "https://www.olimerca.com/noticiadet/la-distribucion-le-pone-facil-al-consumidor-la-compra-de-aove/e63e351a6ccdbcf1f61554a3316037b5"
+  }
+ },
  "https://www.olimerca.com/noticiadet/la-dop-aceite-de-madrid-inicia-su-campana-oleicola-202627/21715c96d1efdca4baabac7eb625c6e4": {
   "estado": "candidata",
   "noticia": {
@@ -4521,6 +5217,18 @@
    "texto": "",
    "titulo": "La DOP Aceite de Madrid inicia su campaña oleícola 2026/27",
    "url": "https://www.olimerca.com/noticiadet/la-dop-aceite-de-madrid-inicia-su-campana-oleicola-202627/21715c96d1efdca4baabac7eb625c6e4"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/la-dop-baena-embarca-en-el-buque-juan-sebastian-de-elcano/047136adda526884353e5efc83208e22": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-03",
+   "fuente": "Olimerca",
+   "orden": 5,
+   "resumen": "",
+   "texto": "",
+   "titulo": "La DOP Baena embarca en el buque Juan Sebastián de Elcano",
+   "url": "https://www.olimerca.com/noticiadet/la-dop-baena-embarca-en-el-buque-juan-sebastian-de-elcano/047136adda526884353e5efc83208e22"
   }
  },
  "https://www.olimerca.com/noticiadet/la-dop-estepa-reconocida-en-los-premios-de-agricultura-y-pesca-de-andalucia/6616d02edbc046274c5f3c7ba47e0b07": {
@@ -4559,6 +5267,18 @@
    "url": "https://www.olimerca.com/noticiadet/la-dop-priego-de-cordoba-arranca-la-xii-edicion-del-mes-del-aove/edf16877fef70f11921880ba887671ed"
   }
  },
+ "https://www.olimerca.com/noticiadet/la-eurocamara-refuerza-la-proteccion-de-los-productores-ecologicos-europeos/bf088fe08fbbefc096dfd55d7aa4a732": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-30",
+   "fuente": "Olimerca",
+   "orden": 22,
+   "resumen": "",
+   "texto": "",
+   "titulo": "La Eurocámara refuerza la protección de los productores ecológicos europeos",
+   "url": "https://www.olimerca.com/noticiadet/la-eurocamara-refuerza-la-proteccion-de-los-productores-ecologicos-europeos/bf088fe08fbbefc096dfd55d7aa4a732"
+  }
+ },
  "https://www.olimerca.com/noticiadet/la-facturacion-de-las-exportaciones-de-aceite-de-oliva-andaluz-cae-un-9-/54ca85b7d1bb9020ccd8eab06df956f0": {
   "estado": "candidata",
   "noticia": {
@@ -4593,6 +5313,30 @@
    "texto": "",
    "titulo": "La formación preventiva, clave para evitar accidentes en el campo",
    "url": "https://www.olimerca.com/noticiadet/la-formacion-preventiva-clave-para-evitar-accidentes-en-el-campo/02bc84ab4f15e8cedbcf8475b1150573"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/la-igp-aceituna-gordal-de-sevilla-inicia-el-tramite-para-su-reconocimiento-europeo/d591a86854f789c0255b2ee069c689e1": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Olimerca",
+   "orden": 14,
+   "resumen": "",
+   "texto": "",
+   "titulo": "La IGP Aceituna Gordal de Sevilla inicia el trámite para su reconocimiento europeo",
+   "url": "https://www.olimerca.com/noticiadet/la-igp-aceituna-gordal-de-sevilla-inicia-el-tramite-para-su-reconocimiento-europeo/d591a86854f789c0255b2ee069c689e1"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/la-incertidumbre-del-sector-oleicola-obliga-a-optimizar-los-costes-de-produccion/0a80e727d8a20bdf11bdaef17cdca3eb": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-02",
+   "fuente": "Olimerca",
+   "orden": 10,
+   "resumen": "",
+   "texto": "",
+   "titulo": "La incertidumbre del sector oleícola obliga a optimizar los costes de producción",
+   "url": "https://www.olimerca.com/noticiadet/la-incertidumbre-del-sector-oleicola-obliga-a-optimizar-los-costes-de-produccion/0a80e727d8a20bdf11bdaef17cdca3eb"
   }
  },
  "https://www.olimerca.com/noticiadet/la-junta-destaca-el-peso-de-dcoop-en-el-sector-agroalimentario-andaluz/c631207ee945bcbc0565ca28ed4bde74": {
@@ -4751,6 +5495,18 @@
    "url": "https://www.olimerca.com/noticiadet/las-cooperativas-destacan-un-cambio-de-tendencia-de-los-precios-en-origen/0d55bf9ca420045ca09df11d73d03316"
   }
  },
+ "https://www.olimerca.com/noticiadet/las-exportaciones-de-aceite-de-oliva-andaluz-caen-un-74/edd555571a3bf6ace8738e56d13b505f": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-11-30",
+   "fuente": "Olimerca",
+   "orden": 21,
+   "resumen": "",
+   "texto": "",
+   "titulo": "Las exportaciones de aceite de oliva andaluz caen un 7,4%",
+   "url": "https://www.olimerca.com/noticiadet/las-exportaciones-de-aceite-de-oliva-andaluz-caen-un-74/edd555571a3bf6ace8738e56d13b505f"
+  }
+ },
  "https://www.olimerca.com/noticiadet/las-opas-respaldan-la-retirada-de-aceite-para-estabilizar-el-mercado/c3ee3c139f7263cc9ffa0bb7b0da1168": {
   "estado": "candidata",
   "noticia": {
@@ -4809,6 +5565,18 @@
    "texto": "",
    "titulo": "Martos se prepara para celebrar su XLVI Fiesta de la Aceituna",
    "url": "https://www.olimerca.com/noticiadet/martos-se-prepara-para-celebrar-su-xlvi-fiesta-de-la-aceituna/b6258ed26e9033e640c4ea666259ffb7"
+  }
+ },
+ "https://www.olimerca.com/noticiadet/mexico-gana-posiciones-en-el-mercado-mundial-del-aceite-de-oliva/a2e7e1dd71332905feecb5c95ccc4162": {
+  "estado": "candidata",
+  "noticia": {
+   "fecha": "2026-12-01",
+   "fuente": "Olimerca",
+   "orden": 13,
+   "resumen": "",
+   "texto": "",
+   "titulo": "México gana posiciones en el mercado mundial del aceite de oliva",
+   "url": "https://www.olimerca.com/noticiadet/mexico-gana-posiciones-en-el-mercado-mundial-del-aceite-de-oliva/a2e7e1dd71332905feecb5c95ccc4162"
   }
  },
  "https://www.olimerca.com/noticiadet/oliduero-estima-una-cosecha-de-aceituna-de-150000-kilos/7e28f3e03d961c9ede9f501555e530c4": {
