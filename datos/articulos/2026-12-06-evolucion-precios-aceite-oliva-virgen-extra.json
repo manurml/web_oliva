@@ -1,0 +1,50 @@
+{
+ "bloques": [
+  {
+   "texto": "Comportamiento del mercado en origen",
+   "tipo": "subtitulo"
+  },
+  {
+   "texto": "El mercado del aceite de oliva virgen extra registra diferentes movimientos según las plazas analizadas. Según los datos de Oleista, en España el AOVE cotiza a 3,125 euros por kilo el 3 de diciembre de 2026, manteniendo una variación del +0,0 % tanto en la sesión anterior como en la semana, y registrando una caída del 1,1 % en el mes, con un rango de 30 días situado entre 3,100 y 3,200 euros por kilo.",
+   "tipo": "parrafo"
+  },
+  {
+   "texto": "Por su parte, en Andalucía el AOVE se situaba en 3,310 euros por kilo el 25 de noviembre de 2026, con una variación del +0,0 % en la sesión anterior, un incremento del 1,2 % en la semana y un aumento del 7,5 % en el mes, moviéndose en un rango de 30 días de 3,050 a 3,310 euros por kilo. En Grecia, el AOVE se paga a 3,250 euros por kilo el 1 de diciembre de 2026, con descensos del 1,5 % tanto en la sesión anterior como en la semana, y del 4,7 % en el mes, con un rango de 30 días entre 3,250 y 3,440 euros por kilo.",
+   "tipo": "parrafo"
+  },
+  {
+   "texto": "Referencias oficiales y contexto internacional",
+   "tipo": "subtitulo"
+  },
+  {
+   "texto": "En el ámbito internacional, el AOVE en Italia registra un precio de 4,453 euros por kilo el 18 de noviembre de 2026, según Oleista, con una variación del +0,0 % en la sesión anterior, una bajada del 4,8 % en la semana y del 6,8 % en el mes, con un rango mensual de 4,453 a 5,181 euros por kilo.",
+   "tipo": "parrafo"
+  },
+  {
+   "texto": "Por otro lado, el Ministerio de Agricultura, en su boletín de la semana 47 del año 2026 (del 16 de noviembre al 22 de noviembre de 2026), publica una media semanal para el AOVE en España de 3,144 euros por kilo, con una subida del 1,4 % en la semana y una caída del 2,9 % en las cuatro semanas. Dentro de este mismo periodo ministerial, destacan las cifras de Andalucía con 3,111 euros por kilo (variación semanal del +2,1 % y de cuatro semanas del -2,8 %), Castilla-La Mancha con 3,260 euros por kilo (semana -1,0 %, cuatro semanas -3,4 %), Cataluña con 3,400 euros por kilo (semana +0,0 %, cuatro semanas -4,2 %) y Extremadura con 3,290 euros por kilo (semana -1,2 %, cuatro semanas -4,9 %). En cuanto a las referencias internacionales del boletín ministerial, Italia sitúa su media para el AOVE en 4,510 euros por kilo (semana -12,1 %), Portugal en 3,150 euros por kilo (semana -9,0 %) y Túnez en 3,330 euros por kilo (semana -6,2 %).",
+   "tipo": "parrafo"
+  }
+ ],
+ "claves": [],
+ "contenido_markdown": "## Comportamiento del mercado en origen\n\nEl mercado del aceite de oliva virgen extra registra diferentes movimientos según las plazas analizadas. Según los datos de Oleista, en España el AOVE cotiza a 3,125 euros por kilo el 3 de diciembre de 2026, manteniendo una variación del +0,0 % tanto en la sesión anterior como en la semana, y registrando una caída del 1,1 % en el mes, con un rango de 30 días situado entre 3,100 y 3,200 euros por kilo.\n\nPor su parte, en Andalucía el AOVE se situaba en 3,310 euros por kilo el 25 de noviembre de 2026, con una variación del +0,0 % en la sesión anterior, un incremento del 1,2 % en la semana y un aumento del 7,5 % en el mes, moviéndose en un rango de 30 días de 3,050 a 3,310 euros por kilo. En Grecia, el AOVE se paga a 3,250 euros por kilo el 1 de diciembre de 2026, con descensos del 1,5 % tanto en la sesión anterior como en la semana, y del 4,7 % en el mes, con un rango de 30 días entre 3,250 y 3,440 euros por kilo.\n\n## Referencias oficiales y contexto internacional\n\nEn el ámbito internacional, el AOVE en Italia registra un precio de 4,453 euros por kilo el 18 de noviembre de 2026, según Oleista, con una variación del +0,0 % en la sesión anterior, una bajada del 4,8 % en la semana y del 6,8 % en el mes, con un rango mensual de 4,453 a 5,181 euros por kilo.\n\nPor otro lado, el Ministerio de Agricultura, en su boletín de la semana 47 del año 2026 (del 16 de noviembre al 22 de noviembre de 2026), publica una media semanal para el AOVE en España de 3,144 euros por kilo, con una subida del 1,4 % en la semana y una caída del 2,9 % en las cuatro semanas. Dentro de este mismo periodo ministerial, destacan las cifras de Andalucía con 3,111 euros por kilo (variación semanal del +2,1 % y de cuatro semanas del -2,8 %), Castilla-La Mancha con 3,260 euros por kilo (semana -1,0 %, cuatro semanas -3,4 %), Cataluña con 3,400 euros por kilo (semana +0,0 %, cuatro semanas -4,2 %) y Extremadura con 3,290 euros por kilo (semana -1,2 %, cuatro semanas -4,9 %). En cuanto a las referencias internacionales del boletín ministerial, Italia sitúa su media para el AOVE en 4,510 euros por kilo (semana -12,1 %), Portugal en 3,150 euros por kilo (semana -9,0 %) y Túnez en 3,330 euros por kilo (semana -6,2 %).",
+ "entradilla": "Analizamos la situación reciente del mercado del aceite de oliva virgen extra a partir de los datos de cotización en origen y las referencias oficiales.",
+ "estado": "published",
+ "etiquetas": [
+  "aove",
+  "precios",
+  "mercado",
+  "oleista"
+ ],
+ "fecha_publicacion": "2026-12-06",
+ "fuente": {
+  "fecha": "2026-12-03",
+  "nombre": "Oleista",
+  "titulo": "Cotizaciones del aceite de oliva",
+  "url": "https://oleista.com/es/precios"
+ },
+ "meta_descripcion": "Consulta la tendencia reciente de los precios del aceite de oliva virgen extra en origen en España, Andalucía, Italia y Grecia según Oleista y el Ministerio.",
+ "redactado_con_ia": true,
+ "slug": "2026-12-06-evolucion-precios-aceite-oliva-virgen-extra",
+ "tipo": "analisis",
+ "titulo": "Evolución de los precios del aceite de oliva virgen extra en origen"
+}
